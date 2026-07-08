@@ -1,0 +1,24 @@
+# Personal story data -- never commit this. Each writer who clones this
+# repo gets their own local database, generated automatically on first run.
+benora_bible.db
+
+# Auto-generated continuity-check prompts (contain your story's canon)
+continuity_prompts/
+
+# Full bible document exports (contain your story's canon)
+exports/
+
+# JSON backups (contain your story's canon)
+backups/
+
+# Local config / API keys, if you add any later
+config.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS clutter
+.DS_Store
