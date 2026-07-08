@@ -1,7 +1,6 @@
-# The Story Bible
+# The Chronicle
 
-A terminal-based worldbuilding and continuity tracker for a novel saga — built for *The Shadow of Benora*, but usable by any writer for any story.
-
+A terminal-based worldbuilding and continuity tracker for a novel saga .
 Tracks characters (with ages that auto-update based on birth year and story time — no more manually retyping ages as your saga spans years), relationships, places, kingdoms, a timeline, and an unlimited number of chapters/parts.
 
 ## Setup
