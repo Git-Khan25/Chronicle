@@ -29,7 +29,7 @@ That's it. On first run it creates `benora_bible.db` (a SQLite file) next to the
 - **Backup / Restore** — export your entire database to a portable JSON file, and restore from one. A real backup beyond just copying the `.db` file.
 - **Trash** — deleting anything (a character, place, relationship, etc.) doesn't erase it immediately; it moves to Trash, where you can restore it or permanently purge it later.
 
-## On page numbers
+ On page numbers
 
 - **.pdf chapters** get real, reliable page numbers, since PDF is a fixed-layout format.
 - **.docx chapters** only get page numbers if you've inserted explicit manual page breaks (Ctrl+Enter in Word). Word's real pagination is calculated at print/render time and isn't stored in the file itself — so if your chapter has no manual breaks, it'll be treated as one single page. For reliable page numbers, export your chapter to PDF before running a continuity check.
